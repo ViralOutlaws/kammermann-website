@@ -1,0 +1,36 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15161d"/>
+      <stop offset="55%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#060607"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#c9a96e" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#c9a96e" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#c9a96e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8d4a8"/>
+      <stop offset="50%" stop-color="#c9a96e"/>
+      <stop offset="100%" stop-color="#8a6f45"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <rect width="900" height="1100" fill="url(#glow)"/>
+
+  <!-- feine Rahmenlinie -->
+  <rect x="40" y="40" width="820" height="1020" fill="none" stroke="#c9a96e" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Monogramm Ring -->
+  <circle cx="450" cy="520" r="170" fill="none" stroke="url(#ring)" stroke-width="1.5" stroke-opacity="0.55"/>
+  <circle cx="450" cy="520" r="148" fill="none" stroke="#c9a96e" stroke-width="0.5" stroke-opacity="0.3"/>
+
+  <!-- Monogramm -->
+  <text x="450" y="555" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#e8d9bf" fill-opacity="0.85" text-anchor="middle" letter-spacing="6">JK</text>
+
+  <!-- dezente Linien unten -->
+  <line x1="200" y1="780" x2="700" y2="780" stroke="#c9a96e" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="450" y="830" font-family="Georgia, serif" font-size="28" letter-spacing="6" fill="#c9a96e" fill-opacity="0.5" text-anchor="middle">JÖRG KAMMERMANN</text>
+</svg>

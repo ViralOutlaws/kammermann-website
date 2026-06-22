@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* ===========================================================
+   Bildung Erfolg Freiheit – Theme
+   Premium, dunkel, edel: tiefes Anthrazit/Schwarz + Champagne-Gold
+   =========================================================== */
+@theme inline {
+  --color-background: #08090c;
+  --color-background-soft: #0f1117;
+  --color-background-elevated: #15171f;
+  --color-foreground: #f3efe6;
+  --color-foreground-muted: #a8a39a;
+  --color-gold: #c9a96e;
+  --color-gold-light: #e8d4a8;
+  --color-gold-dark: #8a6f45;
+  --color-line: #c9a96e26;
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-background);
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Feines Korn-Overlay für die filmische, edle Tiefe */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-dark);
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold);
+}
+
+/* Lenis Smooth Scroll Helper-Klassen */
+html.lenis {
+  height: auto;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Custom Cursor: System-Cursor ausblenden, sobald der goldene Cursor aktiv ist */
+@media (pointer: fine) {
+  body.custom-cursor,
+  body.custom-cursor * {
+    cursor: none;
+  }
+}
+
+/* Wiederverwendbare Utility-Klassen */
+.text-balance {
+  text-wrap: balance;
+}
+
+.container-edge {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container-edge {
+    padding-inline: 3rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container-edge {
+    max-width: 1440px;
+    padding-inline: 5rem;
+  }
+}
